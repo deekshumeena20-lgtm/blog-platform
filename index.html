@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blog Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>Blog Platform with Comments</h1>
+  <h3 id="welcome"></h3>
+  <button onclick="window.location.href='create.html'">
+  Create Blog Post
+</button>
+
+<button onclick="logout()">
+  Logout
+</button>
+
+<button onclick="toggleDarkMode()">
+  🌙 Dark Mode
+</button>
+
+  <button onclick="window.location.href='login.html'">
+    Login
+  </button>
+
+  <button onclick="window.location.href='register.html'">
+    Register
+  </button>
+
+  <h2>All Blog Posts</h2>
+  <input
+  type="text"
+  id="searchInput"
+  placeholder="🔍 Search blog by title..."
+  onkeyup="searchPosts()"
+>
+
+  <div id="posts">
+    <p>No posts available.</p>
+  </div>
+<script src="js/posts.js"></script>
+</body>
+</html>
